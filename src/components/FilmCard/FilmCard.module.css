@@ -60,3 +60,18 @@
   font-size: 0.88rem;
   color: var(--text-muted);
 }
+
+.posterLink {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.titleLink {
+  color: inherit;
+  transition: color 0.15s ease;
+}
+
+.titleLink:hover {
+  color: var(--accent-hover);
+}

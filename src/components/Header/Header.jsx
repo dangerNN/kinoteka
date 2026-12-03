@@ -1,9 +1,9 @@
-import { NavLink } from 'react-router-dom';
+import { NavLink } from 'react-router';
 import styles from './Header.module.css';
 
-export function Header({ title}) {
-    return (
-        <header className={styles.header}>
+export function Header({ title }) {
+  return (
+    <header className={styles.header}>
       <div className={styles.inner}>
         <NavLink to="/" className={styles.brand}>
           <span className={styles.icon} aria-hidden="true">🎬</span>
