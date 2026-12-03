@@ -13,7 +13,37 @@
 }
 
 .heading {
-  margin: 0 0 20px;
+  margin: 0 0 18px;
   font-size: 2rem;
   color: var(--text-main);
+}
+
+.counter {
+  margin: 0 0 18px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.status {
+  padding: 20px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.error {
+  padding: 16px 20px;
+  background-color: #fef2f2;
+  border: 1px solid #dc2626;
+  color: #991b1b;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
 }
